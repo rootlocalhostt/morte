@@ -1,0 +1,15 @@
+{
+    "cnc_ip": "255.255.255.255",
+    "cnc_port": "19191",
+    "bot_port": "12121",
+    "api_port": "9999",
+    "database_ip": "127.0.0.1:3306",
+    "database_name": "cnc_db",
+    "database_user": "root",
+    "database_password": "vanity",
+    "ipinfo_token": "5a46b442ecf9fe",
+    "gobal_slot": 1,
+    "version": "4.5",
+    "anti_honeypot": true,
+	"anti_duplicate": true
+}
